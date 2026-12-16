@@ -6,7 +6,7 @@ My work includes **fine-tuning Small Language Models (SLMs)**, designing **Retri
 ---
 
 ## About Me
-- 💻 **9+ years** of experience in **AI/ML, NLP, Agentic AI , DL, and LLMs** across healthcare, banking, and telecom  
+- 💻 **10+ years** of experience in **AI/ML, NLP, Agentic AI , DL, Voice AI and LLMs** across healthcare, banking, and telecom  
 - 🧠 Expertise in **Generative AI, Agentic AI, RAG pipelines, and LLM/SLM fine-tuning**  
 - ☁️ Hands-on with **AWS (SageMaker, S3, EC2)** & **GCP (BigQuery, Vertex AI)** for scalable ML/AI solutions  
 - 🏆 Recognitions: *Champion Award (Dassault System)* | *Excellence Award (BNY Mellon)* | *Star Of Month Award (Accenture)*  
